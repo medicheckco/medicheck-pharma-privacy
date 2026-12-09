@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicheck Pharma User Guide</title>
+<style>
+  :root { --bg:#f5f7fb; --card:#ffffff; --text:#14213d; --muted:#5b6785; --accent:#1453D6; --line:#e3e8f2; --soft:#e8effc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0b1226; --card:#121c38; --text:#e8edf8; --muted:#a3b0cf; --accent:#6ea8ff; --line:#24304f; --soft:#1a2a52; }
+  }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI",Roboto,Arial,sans-serif }
+  main { max-width:800px; margin:0 auto; padding:32px 16px 48px }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; margin-bottom:16px }
+  h1 { margin:0 0 4px; font-size:28px; line-height:1.2 }
+  h2 { margin:0 0 10px; font-size:20px; color:var(--accent) }
+  h3 { margin:18px 0 6px; font-size:16px }
+  .meta { color:var(--muted); margin:0 0 16px; font-size:14px }
+  .tip { background:var(--soft); border-radius:12px; padding:12px 14px; margin:12px 0 0; font-size:15px }
+  ol, ul { padding-left:22px; margin:6px 0 } li { margin:4px 0 }
+  b { font-weight:600 }
+  nav ol { columns:2; column-gap:24px } @media (max-width:560px){ nav ol { columns:1 } }
+  a { color:var(--accent) }
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+<h1>Medicheck Pharma User Guide</h1>
+<p class="meta">For version 1.0.1 · Works fully offline · Questions: Menu → <b>Help &amp; feedback</b></p>
+<p>This guide takes you from first launch to a working pharmacy: adding medicines and stock, selling, buying from suppliers, prescriptions, money and reports. Words in <b>bold</b> are the exact buttons and menu names in the app. Open the side menu with the <b>☰</b> button at the top left; the bottom bar has <b>Home, Sell, Stock, Reports</b> and <b>More</b>.</p>
+<nav><ol>
+  <li><a href="#setup">First-time setup</a></li>
+  <li><a href="#medicines">Add your medicines</a></li>
+  <li><a href="#stock">Add opening stock</a></li>
+  <li><a href="#selling">Selling at the till</a></li>
+  <li><a href="#returns">Returns and refunds</a></li>
+  <li><a href="#purchasing">Suppliers and receiving goods</a></li>
+  <li><a href="#customers">Customers and prescriptions</a></li>
+  <li><a href="#control">Stock control and expiry</a></li>
+  <li><a href="#money">Cash, bank and expenses</a></li>
+  <li><a href="#reports">Reports</a></li>
+  <li><a href="#staff">Staff, PINs and settings</a></li>
+  <li><a href="#backup">Backups</a></li>
+  <li><a href="#trial">Free trial and full version</a></li>
+</ol></nav>
+</div>
+
+<div class="card" id="setup">
+<h2>1. First-time setup (about 2 minutes)</h2>
+<ol>
+  <li>Open the app and tap <b>Get started</b>.</li>
+  <li><b>Step 1 – Your pharmacy:</b> enter the pharmacy name, your name, country, phone, address and licence number. These appear on receipts and reports.</li>
+  <li><b>Step 2 – Money &amp; tax:</b> choose your currency (you can search it), the tax name (VAT, GST, Sales Tax…) and your default tax rate.</li>
+  <li><b>Step 3 – Secure with a PIN:</b> create a 4–8 digit PIN. You will type it every time you open the app.</li>
+  <li><b>Start with sample data:</b> leave it on if you want to practise with example medicines, suppliers and customers. Turn it <b>off</b> if you are ready to enter your real pharmacy.</li>
+  <li>Tap <b>Launch my pharmacy</b>.</li>
+</ol>
+<p class="tip"><b>Tip:</b> the Home screen shows today's sales, stock value, low stock, expiring batches, prescriptions waiting and money owed. Tap any tile to open the matching list.</p>
+</div>
+
+<div class="card" id="medicines">
+<h2>2. Add your medicines</h2>
+<ol>
+  <li>Menu → <b>Medicines</b> → <b>Add medicine</b>.</li>
+  <li>Fill in <b>Brand / trade name</b> (required), <b>Generic name</b>, <b>Manufacturer</b>, <b>Form</b> (tablet, syrup…), <b>Strength</b> and <b>Units / pack</b>.</li>
+  <li>Choose a <b>Category</b>, enter the <b>Selling price</b>, <b>MRP</b> and <b>Reorder level</b> (you are warned when stock falls below it).</li>
+  <li>Scan or type the <b>Barcode</b>, or leave it blank and the app creates one.</li>
+  <li>Tick <b>Prescription medicine (Rx)</b> or <b>Controlled / scheduled medicine</b> where it applies.</li>
+  <li>Tap <b>Save medicine</b>.</li>
+</ol>
+<p class="tip"><b>Tip:</b> group medicines with Menu → <b>Categories</b>. Print shelf barcode labels from a medicine's page with <b>Print labels</b>.</p>
+</div>
+
+<div class="card" id="stock">
+<h2>3. Add opening stock</h2>
+<p>Stock is kept by <b>batch</b>, so every batch has its own expiry date and cost.</p>
+<ol>
+  <li>Open the medicine (Menu → <b>Medicines</b> → tap it) and tap <b>Opening stock</b>.</li>
+  <li>Enter the <b>Batch number</b>, <b>Expiry date</b>, quantity, <b>Unit cost</b> and selling price.</li>
+  <li>Tap <b>Add stock</b>. Repeat for each batch you already have on the shelf.</li>
+</ol>
+<p class="tip">Use opening stock only for what you already own on day one. New deliveries are added through <a href="#purchasing">Receive goods (GRN)</a> so your supplier balances stay correct.</p>
+</div>
+
+<div class="card" id="selling">
+<h2>4. Selling at the till</h2>
+<ol>
+  <li>Tap <b>Sell</b> in the bottom bar (or <b>New sale</b> on Home).</li>
+  <li>Search by name, generic name or barcode, or tap the scan button to use the camera. USB/Bluetooth barcode scanners work in the search box.</li>
+  <li>Change quantities with <b>–</b> and <b>+</b>. Tap an item to change its quantity, <b>Discount %</b> or <b>Unit price</b>. The batch that expires first is used automatically, and expired stock cannot be sold.</li>
+  <li>Optional: tap <b>Customer</b> to link the sale to a customer (needed for credit, insurance and loyalty points), and <b>Prescription</b> to attach a prescription. If the customer is allergic to a medicine in the cart you get a warning.</li>
+  <li>Use <b>Add discount</b> for a discount on the whole bill.</li>
+  <li>Tap <b>Charge</b>, choose <b>Cash</b>, <b>Card</b>, <b>Mobile wallet</b>, <b>Insurance</b>, <b>Customer credit</b> or <b>Loyalty points</b> (or <b>Split payment</b> to combine them), enter the amount received and tap <b>Complete sale</b>. The change due is shown.</li>
+  <li>On the receipt screen you can <b>Print</b>, <b>Share</b>, or send it by <b>WhatsApp</b> or <b>SMS</b>. Tap <b>New sale</b> for the next customer.</li>
+</ol>
+</div>
+
+<div class="card" id="returns">
+<h2>5. Returns and refunds</h2>
+<ol>
+  <li>Menu → <b>Sales &amp; returns</b> and open the sale (search by invoice number or date).</li>
+  <li>Tap <b>Return / refund</b>, enter the quantities coming back, the refund method and the reason.</li>
+  <li>Choose whether the items go back into stock (not for damaged or opened items), then confirm.</li>
+</ol>
+</div>
+
+<div class="card" id="purchasing">
+<h2>6. Suppliers and receiving goods</h2>
+<h3>Add a supplier</h3>
+<p>Menu → <b>Suppliers</b> → <b>Add supplier</b>: name, contact person, phone, email, <b>Terms (days)</b> and any <b>Opening owed</b> balance.</p>
+<h3>Order (optional)</h3>
+<p>Menu → <b>Purchase orders</b> → <b>New PO</b>. <b>Auto-add all low-stock items</b> fills the order for you. You can send it to the supplier on WhatsApp.</p>
+<h3>Receive a delivery (GRN)</h3>
+<ol>
+  <li>Menu → <b>Goods received (GRN)</b> → <b>Receive</b>, or <b>Receive</b> on Home.</li>
+  <li>Pick the <b>Supplier</b>, enter the supplier's <b>Invoice no.</b> and <b>Invoice date</b>.</li>
+  <li>Add each item with its <b>Batch number</b>, <b>Expiry</b>, <b>Qty</b>, <b>Free qty</b>, <b>Unit cost</b> and <b>Selling price</b>. Add any <b>Invoice discount</b>.</li>
+  <li>If you paid something now, enter <b>Amount paid now</b>; the rest is recorded as owed to the supplier.</li>
+  <li>Tap <b>Post GRN &amp; update stock</b>.</li>
+</ol>
+<h3>Pay a supplier or return stock</h3>
+<p>Open the supplier and tap <b>Pay supplier</b>. To send goods back, Menu → <b>Purchase returns</b> → <b>Return</b>; a batch can only go back to the supplier who delivered it.</p>
+</div>
+
+<div class="card" id="customers">
+<h2>7. Customers and prescriptions</h2>
+<h3>Customers</h3>
+<p>Menu → <b>Customers</b> → <b>Add customer</b>: full name, mobile number, <b>Allergies / medical alerts</b>, insurer and policy number, and a <b>Credit limit</b> if they may buy on credit. Open a customer to see purchases and balance, <b>Receive</b> a payment, start a <b>New Rx</b>, or send a reminder by WhatsApp or SMS.</p>
+<h3>Prescriptions</h3>
+<ol>
+  <li>Menu → <b>Prescriptions</b> → <b>Add prescription</b> (or <b>Rx</b> on Home).</li>
+  <li>Enter the patient (or link a customer), the doctor's name and registration number, the <b>Issued</b> and <b>Valid until</b> dates.</li>
+  <li>Add each medicine with its <b>Dosage</b> and <b>Total quantity</b>, then <b>Save prescription</b>.</li>
+  <li>Tap <b>Dispense at POS</b> to load it into the till. Expired prescriptions cannot be dispensed.</li>
+</ol>
+</div>
+
+<div class="card" id="control">
+<h2>8. Stock control and expiry</h2>
+<ul>
+  <li><b>Stock</b> (bottom bar): all items with quantity and value. Filter by <b>Low</b>, <b>Out of stock</b> or <b>Controlled</b>.</li>
+  <li>Menu → <b>Expiry alerts</b>: batches already <b>Expired</b> and those expiring in the <b>Next 90 days</b>, with the value at risk. Tap a batch to write it off.</li>
+  <li>Menu → <b>Adjustments &amp; damage</b> → <b>Adjustment</b>: record damage, expiry write-offs and stock-count corrections, with a reason.</li>
+  <li>Menu → <b>Recalls</b>: record a medicine recall; affected batches are blocked from sale and you can notify customers who bought them.</li>
+</ul>
+</div>
+
+<div class="card" id="money">
+<h2>9. Cash, bank and expenses</h2>
+<ul>
+  <li>Menu → <b>Cash &amp; bank</b>: your cash drawer and bank accounts. Sales, supplier payments and expenses are posted here automatically. Use <b>Reconcile</b> to tick off transactions against your bank statement or cash count.</li>
+  <li>Menu → <b>Expenses</b> → <b>Add expense</b>: rent, salaries, electricity and so on, and which account paid. Tap an expense to view or delete it.</li>
+  <li>Menu → <b>Receivables &amp; payables</b>: what customers owe you and what you owe suppliers.</li>
+</ul>
+</div>
+
+<div class="card" id="reports">
+<h2>10. Reports</h2>
+<ol>
+  <li>Tap <b>Reports</b> in the bottom bar and choose one of the 29 reports: daily, weekly and monthly sales, sales by payment method or cashier, fast and slow movers, profit margin, stock valuation, expiry, purchases, profit &amp; loss, tax summary, controlled medicine registers, prescription register, activity log and more.</li>
+  <li>Pick a period with <b>Today</b>, <b>This week</b>, <b>This month</b>, <b>Last month</b>, <b>This year</b>, or set <b>From</b> and <b>To</b> dates.</li>
+  <li>Use the buttons at the top to export to CSV (Excel), print, or share as PDF.</li>
+</ol>
+</div>
+
+<div class="card" id="staff">
+<h2>11. Staff, PINs and settings</h2>
+<ul>
+  <li>Menu → <b>Staff</b> → <b>Add staff</b>: each person gets their own name and PIN, so sales and changes show who made them (Menu → <b>Activity log</b>). Only the owner (the person who set up the app) can manage staff, settings and backups.</li>
+  <li>Menu → <b>My profile</b>: change your name or your PIN.</li>
+  <li>Menu → <b>Settings</b>: pharmacy details, currency and tax, receipt footer, near-expiry warning days, loyalty points and approvals.</li>
+  <li>Menu → <b>Lock / log out</b> when you leave the counter. The next person signs in with their own PIN.</li>
+</ul>
+</div>
+
+<div class="card" id="backup">
+<h2>12. Backups – please read</h2>
+<p>All your data lives only on this phone or tablet. If the device is lost, broken or the app is uninstalled, the data is gone unless you have a copy elsewhere.</p>
+<ul>
+  <li>The app makes an automatic backup every day on the device.</li>
+  <li>Regularly go to Menu → <b>Backup &amp; restore</b> → <b>Back up now</b>, then <b>Export</b> and save the file to Google Drive, email, a memory card or a computer.</li>
+  <li>To move to a new device, install the app, complete setup, then Menu → <b>Backup &amp; restore</b> → <b>Restore file</b> and pick your exported backup.</li>
+</ul>
+</div>
+
+<div class="card" id="trial">
+<h2>13. Free trial and full version</h2>
+<ul>
+  <li>Every feature is free for 30 days. The banner on Home shows the days left.</li>
+  <li>To keep using the app after the trial, Menu → <b>Full version</b> → <b>Unlock full version</b>. It is a single payment through Google Play, with no subscription.</li>
+  <li>If you don't unlock, your records stay safe: you can still view them, run reports and make backups.</li>
+  <li>Changed phone or reinstalled? Use the same Google account and tap <b>Restore purchase</b>.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Need help?</h2>
+<p>In the app, open Menu → <b>Help &amp; feedback</b>, choose <b>Bug</b>, <b>Question</b> or <b>Idea</b>, and tap <b>Send by email</b>. Or write to <a href="mailto:medistock.us@gmail.com">medistock.us@gmail.com</a>. We usually reply within 2 working days.</p>
+<p class="meta"><a href="https://medicheckco.github.io/medicheck-pharma-privacy/">Privacy policy</a> · Medicheckco</p>
+</div>
+</main>
+</body>
+</html>
