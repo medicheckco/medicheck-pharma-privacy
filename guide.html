@@ -28,7 +28,7 @@
 <main>
 <div class="card">
 <h1>Medicheck Pharma User Guide</h1>
-<p class="meta">For version 1.0.1 · Works fully offline · Questions: Menu → <b>Help &amp; feedback</b></p>
+<p class="meta">For version 1.1.0 · Works fully offline · Questions: Menu → <b>Help &amp; feedback</b></p>
 <p>This guide takes you from first launch to a working pharmacy: adding medicines and stock, selling, buying from suppliers, prescriptions, money and reports. Words in <b>bold</b> are the exact buttons and menu names in the app. Open the side menu with the <b>☰</b> button at the top left; the bottom bar has <b>Home, Sell, Stock, Reports</b> and <b>More</b>.</p>
 <nav><ol>
   <li><a href="#setup">First-time setup</a></li>
@@ -57,7 +57,7 @@
   <li><b>Start with sample data:</b> leave it on if you want to practise with example medicines, suppliers and customers. Turn it <b>off</b> if you are ready to enter your real pharmacy.</li>
   <li>Tap <b>Launch my pharmacy</b>.</li>
 </ol>
-<p class="tip"><b>Tip:</b> the Home screen shows today's sales, stock value, low stock, expiring batches, prescriptions waiting and money owed. Tap any tile to open the matching list.</p>
+<p class="tip"><b>Tip:</b> Home shows today's sales as one big number (tap the eye to hide or show sales), with a yellow <b>New sale</b> button under it. Below is what needs attention: expired, expiring soon, low on stock and prescriptions waiting. Tap a line to open that list. <b>Menu</b> opens from <b>More</b> in the bottom bar (on tablets it is always on the left).</p>
 </div>
 
 <div class="card" id="medicines">
@@ -65,7 +65,7 @@
 <ol>
   <li>Menu → <b>Medicines</b> → <b>Add medicine</b>.</li>
   <li>Fill in <b>Brand / trade name</b> (required), <b>Generic name</b>, <b>Manufacturer</b>, <b>Form</b> (tablet, syrup…), <b>Strength</b> and <b>Units / pack</b>.</li>
-  <li>Choose a <b>Category</b>, enter the <b>Selling price</b>, <b>MRP</b> and <b>Reorder level</b> (you are warned when stock falls below it).</li>
+  <li>Choose a <b>Category</b>, enter the <b>Selling price</b> and <b>Reorder level</b> (you are warned when stock falls below it).</li>
   <li>Scan or type the <b>Barcode</b>, or leave it blank and the app creates one.</li>
   <li>Tick <b>Prescription medicine (Rx)</b> or <b>Controlled / scheduled medicine</b> where it applies.</li>
   <li>Tap <b>Save medicine</b>.</li>
@@ -78,7 +78,7 @@
 <p>Stock is kept by <b>batch</b>, so every batch has its own expiry date and cost.</p>
 <ol>
   <li>Open the medicine (Menu → <b>Medicines</b> → tap it) and tap <b>Opening stock</b>.</li>
-  <li>Enter the <b>Batch number</b>, <b>Expiry date</b>, quantity, <b>Unit cost</b> and selling price.</li>
+  <li>Enter the <b>Batch number</b>, <b>Expiry</b> (month and year), quantity, <b>Unit cost</b> and selling price.</li>
   <li>Tap <b>Add stock</b>. Repeat for each batch you already have on the shelf.</li>
 </ol>
 <p class="tip">Use opening stock only for what you already own on day one. New deliveries are added through <a href="#purchasing">Receive goods (GRN)</a> so your supplier balances stay correct.</p>
@@ -87,11 +87,11 @@
 <div class="card" id="selling">
 <h2>4. Selling at the till</h2>
 <ol>
-  <li>Tap <b>Sell</b> in the bottom bar (or <b>New sale</b> on Home).</li>
+  <li>Tap the yellow <b>New sale</b> button on Home (or <b>Sell</b> in the bottom bar).</li>
   <li>Search by name, generic name or barcode, or tap the scan button to use the camera. USB/Bluetooth barcode scanners work in the search box.</li>
-  <li>Change quantities with <b>–</b> and <b>+</b>. Tap an item to change its quantity, <b>Discount %</b> or <b>Unit price</b>. The batch that expires first is used automatically, and expired stock cannot be sold.</li>
-  <li>Optional: tap <b>Customer</b> to link the sale to a customer (needed for credit, insurance and loyalty points), and <b>Prescription</b> to attach a prescription. If the customer is allergic to a medicine in the cart you get a warning.</li>
-  <li>Use <b>Add discount</b> for a discount on the whole bill.</li>
+  <li>Change quantities with <b>–</b> and <b>+</b>. Tap an item to change its quantity, <b>Discount %</b> (tap 5% to 25% or type your own) or <b>Unit price</b>. The batch that expires first is used automatically, and expired stock cannot be sold.</li>
+  <li>Optional: tap <b>Walk-in</b> to choose a customer (needed for credit, insurance and loyalty points), and <b>No prescription</b> (<b>No Rx</b> on small screens) to attach a prescription. If the customer is allergic to a medicine in the cart you get a warning.</li>
+  <li>Use <b>Add discount</b> for a discount on the whole bill: tap a percent, type your own, or enter an amount.</li>
   <li>Tap <b>Charge</b>, choose <b>Cash</b>, <b>Card</b>, <b>Mobile wallet</b>, <b>Insurance</b>, <b>Customer credit</b> or <b>Loyalty points</b> (or <b>Split payment</b> to combine them), enter the amount received and tap <b>Complete sale</b>. The change due is shown.</li>
   <li>On the receipt screen you can <b>Print</b>, <b>Share</b>, or send it by <b>WhatsApp</b> or <b>SMS</b>. Tap <b>New sale</b> for the next customer.</li>
 </ol>
@@ -115,7 +115,7 @@
 <h3>Receive a delivery (GRN)</h3>
 <ol>
   <li>Menu → <b>Goods received (GRN)</b> → <b>Receive</b>, or <b>Receive</b> on Home.</li>
-  <li>Pick the <b>Supplier</b>, enter the supplier's <b>Invoice no.</b> and <b>Invoice date</b>.</li>
+  <li>Pick the <b>Supplier</b> (or <b>Add supplier</b> at the top of that list), enter the supplier's <b>Invoice no.</b> and <b>Invoice date</b>.</li>
   <li>Add each item with its <b>Batch number</b>, <b>Expiry</b>, <b>Qty</b>, <b>Free qty</b>, <b>Unit cost</b> and <b>Selling price</b>. Add any <b>Invoice discount</b>.</li>
   <li>If you paid something now, enter <b>Amount paid now</b>; the rest is recorded as owed to the supplier.</li>
   <li>Tap <b>Post GRN &amp; update stock</b>.</li>
@@ -141,7 +141,7 @@
 <h2>8. Stock control and expiry</h2>
 <ul>
   <li><b>Stock</b> (bottom bar): all items with quantity and value. Filter by <b>Low</b>, <b>Out of stock</b> or <b>Controlled</b>.</li>
-  <li>Menu → <b>Expiry alerts</b>: batches already <b>Expired</b> and those expiring in the <b>Next 90 days</b>, with the value at risk. Tap a batch to write it off.</li>
+  <li>Menu → <b>Expiry alerts</b>: batches already <b>Expired</b> and those expiring soon (for example <b>Next 90 days</b>; change the number in Settings), with the value at risk. Tap a batch to write it off.</li>
   <li>Menu → <b>Adjustments &amp; damage</b> → <b>Adjustment</b>: record damage, expiry write-offs and stock-count corrections, with a reason.</li>
   <li>Menu → <b>Recalls</b>: record a medicine recall; affected batches are blocked from sale and you can notify customers who bought them.</li>
 </ul>
